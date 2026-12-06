@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pocock-engineering-skills",
+  "version": "0.1.0",
+  "description": "Unofficial packaging of Matt Pocock's 27 promoted engineering and productivity skills.",
+  "repository": "https://github.com/rteats/pocock",
+  "homepage": "https://github.com/rteats/pocock",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pocock Engineering Skills",
+        "shortDescription": "27 software engineering skills",
+        "longDescription": "An unofficial skills bundle for developers working through requirements, architecture, debugging, test-driven development, and code review. It includes workflows for project setup, turning specs into tickets, and handing work off.",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "Interview me about this feature and turn the decisions into a spec.",
+          "Help me implement this feature test-first.",
+          "Review these changes for correctness and maintainability."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "Initial package of 27 engineering and productivity skills from Matt Pocock’s MIT-licensed upstream collection."
+      }
+    }
+  }
+}
